@@ -7,7 +7,7 @@
 
 ### Original modules
 
-The following modules had been in the [repos](https://github.com/tara-nguyen/pygame-football/tree/4a8ffb20957ad7faba00bda1d9cf337846650662) before any other branch was created:
+See [repos at initial commit](https://github.com/tara-nguyen/pygame-football/tree/4a8ffb20957ad7faba00bda1d9cf337846650662).
 - `ClassesForMyFirstGame` – contains classes `Game`, `Background`, `Goal`, `Player`, and `Ball`
 - `CroppingImages` – contains two functions for cropping images in PyGame
 - `LineParams` – contains functions for obtaining parameters related to lines and points on the screen

@@ -1,6 +1,6 @@
 ### Overview
 
-- **Description:** 
+- **Description** 
   - Third branch of [pygame-football repos](https://github.com/tara-nguyen/pygame-football/wiki)
   - Developed from branch [`add-goalkeeper`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-add-goalkeeper) 
     - Major changes:

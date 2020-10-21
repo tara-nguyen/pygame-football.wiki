@@ -48,25 +48,36 @@ From branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branc
 - Remove `getCenter()` and `getCenterPos()`
 
 **Changes to `Ball` class in `NonplayerClasses`**
-- Remove: `setVelocity()`, `getVelocity()`, `setFinalStep1()`, `setFinalStep2()`, `hitGoalPosts()`, `checkBouncing()`, `hitPlayer()`, and `checkGoal()`
+- Remove: 
+  - `setVelocity()`
+  - `getVelocity()` 
+  - `setFinalStep1()`  
+  - `setFinalStep2()`  
+  - `decrementStep()`
+  - `hitGoalPosts()`  
+  - `checkBouncing()`  
+  - `hitPlayer()` 
+  - `checkGoal()`
 - Rename:
   - `setFirstStep()` to `setStep1`,
   - `setStep()` to `setStep2()`,
-  - `setFinalStepSB()` to `approachScrBounds()`,
-  - `setFinalStepGP()` to `approachGoalPosts()`,
+  - `setFinalStepSB()` to `apprScrBounds()`,
+  - `setFinalStepGP()` to `apprGoalPosts()`,
   - `bounceBack()` to `bounceOff()`,
   - `resetBall()` to `reset()`, and
   - `updateBall()` to `update()`
-- Add methods: `getNewStep1()`, `getNewStep2()`, and `approachPlayer()`
-- Modify code for setting final step (`approachScrBounds()`, `approachGoalPosts()`, and `approachPlayer()`)
+- Add methods: `getNewStep1()`, `getNewStep2()`, and `apprPlayer()`
+- Modify code for setting final step (`apprScrBounds()`, `apprGoalPosts()`, and `apprPlayer()`)
 - Modify `bounceOff()` to accommodate changing both lateral and vertical steps at the same time
 - Modify `move()` so that the ball makes only one movement per keypress
 
 **Changes to `PlayerClasses`**
-- Add to `Player`: `getCorners()` and `getShoulderAngle()` methods
+- Add to `Player`: `getCorners()` method
 - Move code for `getMidpoint()` into `getRotation()` and remove `getMidpoint()`
 - Combine `moveStraight()`, `moveToBall()`, and `moveAroundBall()` into one method called `move()` in `Player`. Remove `move()` method in `Outfielder`
 - Rename: 
+  - `getDistanceToBall()` to `getDistToBall()`
+  - `getDistanceMoved()` to `getDistMoved()`
   - `updatePlayer()` to `updateAll()`
   - `move()` in `Goalkeeper` to `moveAcross()`
 - Combine `prepareBallKick()` and `updateKickingFoot()` into one method called `kickBall()` in `Player`. Remove `kickBall()` methods in `Goalkeeper` and `Outfielder`

@@ -1,6 +1,6 @@
 ### Overview
 
-- **Description:** 
+- **Description** 
   - Second branch of [pygame-football repos](https://github.com/tara-nguyen/pygame-football/wiki)
   - Developed from branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-master) 
     - **Major change:** [Add a goalkeeper who is able to move between goal posts, catch the ball, and kick it back to the outfielder.](https://github.com/tara-nguyen/pygame-football/milestone/1)

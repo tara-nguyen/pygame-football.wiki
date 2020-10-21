@@ -3,7 +3,6 @@
 - **Description:** 
   - Second branch of [pygame-football repos](https://github.com/tara-nguyen/pygame-football/wiki)
   - Developed from branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-master) 
-    - See [repos at initial commit](https://github.com/tara-nguyen/pygame-football/tree/4a8ffb20957ad7faba00bda1d9cf337846650662)
     - **Major change:** [Add a goalkeeper who is able to move between goal posts, catch the ball, and kick it back to the outfielder.](https://github.com/tara-nguyen/pygame-football/milestone/1)
   - **Status:** Completed
 - **Author:** [Tara Nguyen](https://github.com/tara-nguyen)
@@ -12,35 +11,35 @@
 
 ### List of modules
 
-**New modules:**
+**New modules**
 - `MyFirstGameUsingClassesVer2` – main program, from which the game is initiated
 - `NonplayerClasses` – adapted from `ClassesForMyFirstGame` (from branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-master)); contains classes `Game`, `Background`, `Goal`, and `Ball`
 - `PlayerClasses` – adapted from `ClassesForMyFirstGame` (from branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-master)); contains classes `Player`, `Goalkeeper`, and `Outfielder`
 
-**Unused modules (from branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-master)):**
+**Unused modules (from branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-master))**
 - `ClassesForMyFirstGame`
 - `MyFirstGame`
 - `MyFirstGameUsingClassesVer1`
 
 ### Commits
 
-**Changes from `MyFirstGameUsingClassesVer1` to `MyFirstGameUsingClassesVer2`:**
+**Changes from `MyFirstGameUsingClassesVer1` to `MyFirstGameUsingClassesVer2`**
 - Add goalkeeper
 - Add `processMovements()` function
 
-**Changes from `ClassesForMyFirstGame` to `NonplayerClasses`, excluding changes to `Ball` class:**
+**Changes from `ClassesForMyFirstGame` to `NonplayerClasses`, excluding changes to `Ball` class**
 - Remove `Player` class
 - Add to `Game`: `addToLists()` and `getLists()` methods
 - Add to `Background`: `load()` method
 - Add `isBetween()` and `getTrig()` functions, outside of the classes
 
-**Changes to `Ball` class in `NonplayerClasses`:**
+**Changes to `Ball` class in `NonplayerClasses`**
 - Add method `load()`
 - Remove `getSinCos()`
 - Rename `moveBall()` to `move()` and modify it to accommodate goalkeeper movements
 - Modify `hitPlayer()` to accommodate the presence of multiple players
 
-**Changes from `ClassesForMyFirstGame` to `PlayerClasses`:**
+**Changes from `ClassesForMyFirstGame` to `PlayerClasses`**
 - Keep only `Player` class and remove the rest
 - Add classes: `Goalkeeper` and `Outfielder`
 - Rename `setStartPos()` to `setFootStartPos()`

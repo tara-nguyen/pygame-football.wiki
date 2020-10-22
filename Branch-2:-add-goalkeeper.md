@@ -2,7 +2,7 @@
 
 - **Description** 
   - Second branch of [pygame-football repos](https://github.com/tara-nguyen/pygame-football/wiki)
-  - Developed from branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-master) 
+  - Developed from branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-1:-master) 
     - **Major change:** [Add a goalkeeper who is able to move between goal posts, catch the ball, and kick it back to the outfielder.](https://github.com/tara-nguyen/pygame-football/milestone/1)
   - **Status:** Completed
 - **Author:** [Tara Nguyen](https://github.com/tara-nguyen)
@@ -13,10 +13,10 @@
 
 **New modules**
 - `MyFirstGameUsingClassesVer2` – main program, from which the game is initiated
-- `NonplayerClasses` – adapted from `ClassesForMyFirstGame` (from branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-master)); contains classes `Game`, `Background`, `Goal`, and `Ball`
-- `PlayerClasses` – adapted from `ClassesForMyFirstGame` (from branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-master)); contains classes `Player`, `Goalkeeper`, and `Outfielder`
+- `NonplayerClasses` – adapted from `ClassesForMyFirstGame` (from branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-1:-master)); contains classes `Game`, `Background`, `Goal`, and `Ball`
+- `PlayerClasses` – adapted from `ClassesForMyFirstGame` (from branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-1:-master)); contains classes `Player`, `Goalkeeper`, and `Outfielder`
 
-**Unused modules (from branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-master))**
+**Unused modules (from branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-1:-master))**
 - `ClassesForMyFirstGame`
 - `MyFirstGame`
 - `MyFirstGameUsingClassesVer1`

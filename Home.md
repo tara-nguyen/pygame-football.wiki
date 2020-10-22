@@ -3,7 +3,7 @@ Welcome to the pygame-football wiki!
 # Overview
 
 - **Author:** [Tara Nguyen](https://github.com/tara-nguyen)
-- **Status:** Active
+- **Status:** Ongoing
 - **Language:** Python 3.7.8
 - **PyGame version:** 1.9.6
 

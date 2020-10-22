@@ -17,8 +17,8 @@ See [repos at initial commit](https://github.com/tara-nguyen/pygame-football/tre
 
 ### Modules added from other branches
 
-- `MyFirstGameUsingClassesVer2` – main program in branch [`add-goalkeeper`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-add-goalkeeper)
-- `MyFirstGameUsingClassesVer3` – main program in branch [`outfielder-movements`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-outfielder-movements)
+- `MyFirstGameUsingClassesVer2` – main program in branch [`add-goalkeeper`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-2:-add-goalkeeper)
+- `MyFirstGameUsingClassesVer3` – main program in branch [`outfielder-movements`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-3:-outfielder-movements)
 - `MoveFunctionsUpdated` – updated version of `MoveFunctions`
 - `NonplayerClasses` – contains classes `Game`, `Background`, `Goal`, and `Ball`
 - `PlayerClasses` – contains classes `Player`, `Goalkeeper`, and `Outfielder`

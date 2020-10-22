@@ -2,7 +2,7 @@
 
 - **Description** 
   - Third branch of [pygame-football repos](https://github.com/tara-nguyen/pygame-football/wiki)
-  - Developed from branch [`add-goalkeeper`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-add-goalkeeper) 
+  - Developed from branch [`add-goalkeeper`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-2:-add-goalkeeper) 
     - Major changes:
       - [Enable outfielder to move in any direction using only the arrow keys.](https://github.com/tara-nguyen/pygame-football/milestone/2)
       - [Fix strange ball behavior](https://github.com/tara-nguyen/pygame-football/milestone/4)
@@ -19,10 +19,10 @@
 
 **Unused modules**
 
-From branch [`add-goalkeeper`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-add-goalkeeper)
+From branch [`add-goalkeeper`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-2:-add-goalkeeper)
 - `MoveFunctions`
 
-From branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-master)
+From branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-1:-master)
 - `ClassesForMyFirstGame`
 - `MyFirstGame`
 - `MyFirstGameUsingClassesVer1`

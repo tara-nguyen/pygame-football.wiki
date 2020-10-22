@@ -10,6 +10,6 @@ Welcome to the pygame-football wiki!
 # Branches
 
 In order of date created:
-- [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-master)
-- [`add-goalkeeper`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-add-goalkeeper)
-- [`outfielder-movements`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-outfielder-movements)
+- [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-1:-master)
+- [`add-goalkeeper`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-2:-add-goalkeeper)
+- [`outfielder-movements`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-3:-outfielder-movements)

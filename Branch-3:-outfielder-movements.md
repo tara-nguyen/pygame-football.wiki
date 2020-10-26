@@ -4,7 +4,7 @@
   - Third branch of [pygame-football repos](https://github.com/tara-nguyen/pygame-football/wiki)
   - Developed from branch [`add-goalkeeper`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-2:-add-goalkeeper) 
     - Major changes:
-      - [Enable outfielder to move in any direction using only the arrow keys.](https://github.com/tara-nguyen/pygame-football/milestone/2)
+      - [Enable outfielder to move in any direction using only the arrow keys](https://github.com/tara-nguyen/pygame-football/milestone/2)
       - [Fix strange ball behavior](https://github.com/tara-nguyen/pygame-football/milestone/4)
   - **Status:** Ongoing
 - **Author:** [Tara Nguyen](https://github.com/tara-nguyen)

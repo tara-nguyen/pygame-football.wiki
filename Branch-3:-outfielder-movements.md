@@ -66,9 +66,9 @@ From branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branc
   - `bounceBack()` to `bounceOff()`,
   - `resetBall()` to `reset()`, and
   - `updateBall()` to `update()`
-- Add methods: `getNewStep1()`, `getNewStep2()`, and `apprPlayer()`
+- Add methods: `getNewStep1()`, `getNewStep2()`, `apprPlayer()`, and `bounceOffPl()`
 - Modify code for setting final step (`apprScrBounds()`, `apprGoalPosts()`, and `apprPlayer()`)
-- Modify `bounceOff()` to accommodate changing both lateral and vertical steps at the same time
+- Modify `bounceOff()` so that the ball bounces off properly (see [#17](https://github.com/tara-nguyen/pygame-football/issues/17))
 - Modify `move()` so that the ball makes only one movement per keypress
 
 **Changes to `PlayerClasses`**

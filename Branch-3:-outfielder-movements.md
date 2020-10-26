@@ -6,7 +6,7 @@
     - Major changes:
       - [Enable outfielder to move in any direction using only the arrow keys](https://github.com/tara-nguyen/pygame-football/milestone/2)
       - [Fix strange ball behavior](https://github.com/tara-nguyen/pygame-football/milestone/4)
-  - **Status:** Ongoing
+  - **Status:** On hold
 - **Author:** [Tara Nguyen](https://github.com/tara-nguyen)
 - **Language:** Python 3.7.8
 - **PyGame version:** 1.9.6

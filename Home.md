@@ -13,3 +13,4 @@ In order of date created:
 - [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-1:-master)
 - [`add-goalkeeper`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-2:-add-goalkeeper)
 - [`outfielder-movements`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-3:-outfielder-movements)
+- [`enhance-movement-control`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-4:-enhance-movement-control)

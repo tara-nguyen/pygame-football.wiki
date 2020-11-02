@@ -20,6 +20,7 @@
 **Unused modules**
 
 From branch [`add-goalkeeper`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-2:-add-goalkeeper)
+- `MyFirstGameUsingClassesVer2`
 - `MoveFunctions`
 
 From branch [`master`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-1:-master)

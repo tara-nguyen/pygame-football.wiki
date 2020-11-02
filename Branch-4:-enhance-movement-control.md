@@ -3,8 +3,7 @@
 - **Description** 
   - Fourth branch of [pygame-football repos](https://github.com/tara-nguyen/pygame-football/wiki)
   - Developed from branch [`outfielder-movements`](https://github.com/tara-nguyen/pygame-football/wiki/Branch-3:-outfielder-movements)
-    - Major changes:
-      - [Enhance movement control](https://github.com/tara-nguyen/pygame-football/milestone/5)
+    - Major change: [Enhance movement control](https://github.com/tara-nguyen/pygame-football/milestone/5)
   - **Status:** On hold
 - **Author:** [Tara Nguyen](https://github.com/tara-nguyen)
 - **Language:** Python 3.7.8
